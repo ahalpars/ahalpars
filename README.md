@@ -18,3 +18,7 @@ Race the clock through a maze generated with depth-first search. Choose one of t
 Set custom focus and break intervals, track completed sessions, and bring the timer back from the system tray with a keyboard shortcut.
 
 `Python` · `Tkinter` · `pystray`
+
+---
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ahmet-alperen-arslan-90a0062a1/)
